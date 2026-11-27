@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Adore&amp;Ore IX</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cinzel:wght@400;600&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  @page { size: 297mm 420mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 297mm; height: 420mm; background: #fff; color: #111; }
+  .page {
+    position: relative; width: 297mm; height: 420mm; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 34mm 26mm 38mm;
+  }
+  /* moldura e eixo vertical ecoando o logotipo */
+  .frame { position: absolute; inset: 14mm; border: 0.6mm solid #111; }
+  .frame::after { content: ""; position: absolute; inset: 3mm; border: 0.25mm solid #111; }
+  .axis { position: absolute; left: 50%; width: 0.6mm; background: #111; transform: translateX(-50%); }
+  .axis.top { top: 14mm; height: 16mm; }
+  .axis.bottom { bottom: 14mm; height: 16mm; }
+
+  .logo { width: 236mm; margin-top: 8mm; }
+
+  .verse {
+    margin-top: 22mm; text-align: center;
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 24pt; line-height: 1.35; color: #333; max-width: 200mm;
+  }
+  .verse small { display: block; margin-top: 3mm; font-style: normal; font-size: 12pt; letter-spacing: 3pt; text-transform: uppercase; color: #666; }
+
+  .rule { display: flex; align-items: center; gap: 6mm; margin: 22mm 0 18mm; width: 200mm; }
+  .rule span { flex: 1; height: 0.35mm; background: #111; }
+  .rule i { width: 4mm; height: 4mm; border: 0.5mm solid #111; transform: rotate(45deg); }
+
+  .date { display: flex; align-items: center; gap: 12mm; }
+  .date .big {
+    font-family: 'Cinzel', serif; font-weight: 600;
+    font-size: 108pt; line-height: 1; letter-spacing: 2pt;
+  }
+  .date .side { border-left: 0.6mm solid #111; padding-left: 10mm; font-family: 'Cinzel', serif; }
+  .date .side .m { font-size: 34pt; letter-spacing: 6pt; line-height: 1.1; }
+  .date .side .y { font-size: 34pt; letter-spacing: 6pt; line-height: 1.1; color: #555; }
+
+  .time {
+    margin-top: 12mm; font-family: 'Cinzel', serif; font-size: 30pt; letter-spacing: 8pt;
+  }
+  .time b { font-weight: 600; }
+
+  .place {
+    margin-top: auto; width: 100%; text-align: center;
+    border-top: 0.35mm solid #111; padding-top: 12mm;
+  }
+  .place .label { font-family: 'Open Sans', sans-serif; font-weight: 300; font-size: 13pt; letter-spacing: 6pt; text-transform: uppercase; color: #555; }
+  .place .name { margin-top: 4mm; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38pt; line-height: 1.1; }
+  .place .addr { margin-top: 3mm; font-family: 'Open Sans', sans-serif; font-weight: 400; font-size: 17pt; letter-spacing: 1pt; color: #222; }
+  .place .free { margin-top: 10mm; font-family: 'Cinzel', serif; font-size: 15pt; letter-spacing: 5pt; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="frame"></div>
+  <div class="axis top"></div>
+  <div class="axis bottom"></div>
+
+  <img class="logo" src="logo.png" alt="Adore&amp;Ore IX – Busque e Encontrarás">
+
+  <p class="verse">“Buscai, e encontrareis; batei, e abrir-se-vos-á.”<small>Mateus 7:7</small></p>
+
+  <div class="rule"><span></span><i></i><span></span></div>
+
+  <div class="date">
+    <div class="big">12</div>
+    <div class="side"><div class="m">DEZEMBRO</div><div class="y">2026</div></div>
+  </div>
+  <div class="time">SÁBADO · ÀS <b>18H</b></div>
+
+  <div class="place">
+    <div class="label">Local</div>
+    <div class="name">Poliesportivo do Petrovale</div>
+    <div class="addr">Rua Marrocos, nº 100 – Petrovale</div>
+    <div class="free">VENHA ADORAR CONOSCO</div>
+  </div>
+</div>
+</body>
+</html>
